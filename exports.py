@@ -96,7 +96,7 @@ def pdf(t):
             topMargin=55,
             bottomMargin=55,
             title=t["title"],
-            author="Work Archive",
+            author="SC Work STT",
         )
         flow = []
         for kind, text in lines(t):

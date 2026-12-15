@@ -31,7 +31,7 @@ def notify():
         [
             "/usr/bin/osascript",
             "-e",
-            'display notification "Your recording is ready to review." with title "Work Archive"',
+            'display notification "Your recording is ready to review." with title "SC Work STT"',
         ],
         check=False,
         capture_output=True,

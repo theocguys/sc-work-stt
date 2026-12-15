@@ -1,6 +1,6 @@
-# Work Archive Open
+# SC Work STT
 
-A local-first archive for voice recordings on Apple silicon Macs. Drop in an audio
+Speech-to-text and searchable notes for Soundcore Work recordings on Apple silicon Macs. Drop in an audio
 export from Soundcore Work or another recorder and get local transcription, a
 searchable archive and exportable notes. An optional native recorder pendant in
 the macOS menu bar opens the archive and displays recorder status.
@@ -33,7 +33,7 @@ Optional menu bar widget:
 
 ```sh
 ./native/build-recorder-status.sh
-open "$HOME/Applications/Work Archive Open Status.app"
+open "$HOME/Applications/SC Work STT Status.app"
 ```
 
 ### Optional startup at login

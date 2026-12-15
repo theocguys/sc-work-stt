@@ -16,8 +16,8 @@ struct RecorderStatus: Decodable {
     let transfer: Transfer?
     let checked_at: Double?
 
-    static let checking = RecorderStatus(state: "checking", connected: nil, label: "Checking Work Archive…", transfer: nil, checked_at: nil)
-    static let unavailable = RecorderStatus(state: "unknown", connected: nil, label: "Work Archive is unavailable", transfer: nil, checked_at: nil)
+    static let checking = RecorderStatus(state: "checking", connected: nil, label: "Checking SC Work STT…", transfer: nil, checked_at: nil)
+    static let unavailable = RecorderStatus(state: "unknown", connected: nil, label: "SC Work STT is unavailable", transfer: nil, checked_at: nil)
     var connection: String {
         switch connected {
         case true?: return "Connected"
@@ -200,10 +200,10 @@ final class RecorderMenu: NSObject, NSApplicationDelegate, NSMenuDelegate {
         [header, connection, label].forEach(menu.addItem)
         detail.forEach(menu.addItem)
         menu.addItem(.separator())
-        let open = NSMenuItem(title: "Open Work Archive", action: #selector(openArchive), keyEquivalent: "")
+        let open = NSMenuItem(title: "Open SC Work STT", action: #selector(openArchive), keyEquivalent: "")
         open.target = self
         menu.addItem(open)
-        let quit = NSMenuItem(title: "Quit Work Archive Open Status", action: #selector(quitApp), keyEquivalent: "q")
+        let quit = NSMenuItem(title: "Quit SC Work STT Status", action: #selector(quitApp), keyEquivalent: "q")
         quit.target = self
         menu.addItem(quit)
         statusBar.menu = menu
@@ -259,7 +259,7 @@ if CommandLine.arguments.contains("--inspect-legacy-status") {
     if let status = LegacyRecorderStatus.read() {
         print(([status.connection, status.label] + status.details).joined(separator: "\n"))
     } else {
-        print("No Work Archive legacy recorder status")
+        print("No SC Work STT legacy recorder status")
         exit(1)
     }
 } else if CommandLine.arguments.contains("--self-test") {

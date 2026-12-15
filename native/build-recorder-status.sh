@@ -1,10 +1,10 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-output="${1:-$HOME/Applications/Work Archive Open Status.app}"
+output="${1:-$HOME/Applications/SC Work STT Status.app}"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
-app="$tmp/Work Archive Open Status.app"
+app="$tmp/SC Work STT Status.app"
 mkdir -p "$app/Contents/MacOS"
 swiftc -swift-version 5 -O RecorderStatusMenu.swift -o "$app/Contents/MacOS/WorkArchiveStatus"
 cat > "$app/Contents/Info.plist" <<'PLIST'
@@ -13,8 +13,8 @@ cat > "$app/Contents/Info.plist" <<'PLIST'
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>local.workarchive.open.status-menu</string>
 <key>CFBundleExecutable</key><string>WorkArchiveStatus</string>
-<key>CFBundleName</key><string>Work Archive Open Status</string>
-<key>CFBundleDisplayName</key><string>Work Archive Open Status</string>
+<key>CFBundleName</key><string>SC Work STT Status</string>
+<key>CFBundleDisplayName</key><string>SC Work STT Status</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleVersion</key><string>1</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>
