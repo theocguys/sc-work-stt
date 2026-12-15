@@ -1,0 +1,54 @@
+{
+  "files": {
+    ".gitattributes": [
+      1519,
+      null
+    ],
+    "README.md": [
+      30,
+      null
+    ],
+    "config.json": [
+      38,
+      null
+    ],
+    "onnx/model.onnx": [
+      26535549,
+      "3955447b0499dc9e0a4541a895df08b03c69098eba4e56c02b5603e9f7f4fcbb"
+    ],
+    "onnx/model_bnb4.onnx": [
+      26535568,
+      "63c848711bf23eb6ca766be77aa5c2ed45c43319d4ab019d03632b5803d4e081"
+    ],
+    "onnx/model_fp16.onnx": [
+      13275215,
+      "a475a846c101498ef95220d151a85efcb2b99b87ee5f226a650b5d03813c4df5"
+    ],
+    "onnx/model_int8.onnx": [
+      6685123,
+      "6416fae0599c33bdaf7188e99695edc5fafde190a102c511c881245a109de4c3"
+    ],
+    "onnx/model_q4.onnx": [
+      26535568,
+      "63c848711bf23eb6ca766be77aa5c2ed45c43319d4ab019d03632b5803d4e081"
+    ],
+    "onnx/model_q4f16.onnx": [
+      13275234,
+      "e3d8b1a79f96cb9a35f49b24417543f0c17161a1b9d920827c2f5d9d9f25c2e4"
+    ],
+    "onnx/model_quantized.onnx": [
+      6685134,
+      "f73f647730ae440ae411c2241290f42ff5b2106dd3176c897fe6fbb1950d5393"
+    ],
+    "onnx/model_uint8.onnx": [
+      6685134,
+      "f73f647730ae440ae411c2241290f42ff5b2106dd3176c897fe6fbb1950d5393"
+    ],
+    "preprocessor_config.json": [
+      371,
+      null
+    ]
+  },
+  "repo": "onnx-community/wespeaker-voxceleb-resnet34-LM",
+  "rev": "6a61a1833ff2583aabeba044f5c8221f00b67ceb"
+}

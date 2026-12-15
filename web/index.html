@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Work Archive</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img alt="" src="/mark.svg" width="34" height="34" />Work Archive
+      </div>
+      <div class="topActions">
+        <button id="health" aria-label="Archive status" title="Archive status">
+          <span class="recorderGlyph" aria-hidden="true"></span><span id="local">Recorder status</span></button
+        ><button id="ask" class="primary">
+          <span aria-hidden="true">✦</span> Ask archive
+        </button>
+      </div>
+    </header>
+    <main>
+      <aside aria-label="Recordings">
+        <div class="tools">
+          <div class="flex">
+            <h2>Library</h2>
+            <span id="totals"></span>
+          </div>
+          <div class="search">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="10" cy="10" r="7" />
+              <path d="m15 15 6 6" /></svg
+            ><input
+              id="find"
+              type="search"
+              placeholder="Search all conversations"
+              aria-label="Search archive"
+            /><button
+              id="filter"
+              title="Filters"
+              aria-expanded="false"
+              aria-label="Filters"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M3 7h5m4 0h9M3 17h10m4 0h4" />
+                <circle cx="10" cy="7" r="2" />
+                <circle cx="15" cy="17" r="2" />
+              </svg>
+            </button>
+          </div>
+          <div id="filters" hidden>
+            <label>From<input type="date" id="from" /></label
+            ><label>Through<input type="date" id="to" /></label>
+            <label
+              >Person<input
+                id="people"
+                placeholder="Any person"
+                list="peopleList" /><datalist id="peopleList"></datalist
+            ></label>
+            <label
+              >Company<input
+                id="companies"
+                placeholder="Any company"
+                list="companiesList" /><datalist id="companiesList"></datalist
+            ></label>
+            <label
+              >Topic<input
+                id="tags"
+                placeholder="Any topic"
+                list="tagsList" /><datalist id="tagsList"></datalist
+            ></label>
+            <label
+              >Project<input
+                id="projects"
+                placeholder="Any project"
+                list="projectsList" /><datalist id="projectsList"></datalist
+            ></label>
+            <label class="check"
+              ><input id="semantic" type="checkbox" />Include related
+              passages</label
+            ><button id="clear" class="subtle">Clear</button>
+          </div>
+          <div class="switch">
+            <button id="all" class="chosen">Recordings</button
+            ><button id="tasks">Open actions <span id="count"></span></button>
+          </div>
+        </div>
+        <div id="list"></div>
+      </aside>
+      <article id="recording">
+        <section id="intro" aria-label="Recording details">
+          <div class="flex meta">
+            <button id="back">‹ Library</button><span id="date"></span>
+            <div class="compact">
+              <button id="edit">Edit</button
+              ><button id="export">Export ↓</button>
+            </div>
+          </div>
+          <h1 id="title">Opening your archive…</h1>
+          <div id="topics"></div>
+          <p id="alert" hidden></p>
+          <div id="player">
+            <button id="play" aria-label="Play">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path id="shape" d="M7 4v16l13-8Z" />
+              </svg></button
+            ><button
+              id="rewind"
+              title="Back ten seconds"
+              aria-label="Back ten seconds"
+            >
+              ↶10
+            </button>
+            <span id="elapsed">0:00</span>
+            <div id="timeline">
+              <canvas id="wave" aria-hidden="true"></canvas
+              ><input
+                type="range"
+                id="seek"
+                min="0"
+                max="1000"
+                value="0"
+                aria-label="Playback position"
+              />
+            </div>
+            <span id="duration">0:00</span>
+            <button id="speed" title="Playback speed">1×</button>
+          </div>
+          <audio id="audio" preload="metadata"></audio>
+          <nav>
+            <button id="overview" class="active">Notes</button
+            ><button id="transcript">Transcript</button
+            ><button id="source">File details</button>
+          </nav>
+        </section>
+        <section id="page"></section>
+      </article>
+    </main>
+    <dialog id="panel">
+      <div class="flex">
+        <h2 id="dialogTitle"></h2>
+        <button id="close" title="Close">✕</button>
+      </div>
+      <div id="dialogContent"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

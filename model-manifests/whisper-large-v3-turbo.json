@@ -1,0 +1,14 @@
+{
+  "files": {
+    "config.json": [
+      268,
+      null
+    ],
+    "weights.safetensors": [
+      1613977612,
+      "951ed3fc1203e6a62467abb2144a96ce7eafca8fa77e3704fdb8635ff3e7f8a6"
+    ]
+  },
+  "repo": "mlx-community/whisper-large-v3-turbo",
+  "rev": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb"
+}

@@ -1,0 +1,58 @@
+{
+  "files": {
+    ".gitattributes": [
+      1570,
+      null
+    ],
+    "README.md": [
+      969,
+      null
+    ],
+    "added_tokens.json": [
+      707,
+      null
+    ],
+    "chat_template.jinja": [
+      4040,
+      null
+    ],
+    "config.json": [
+      938,
+      null
+    ],
+    "generation_config.json": [
+      238,
+      null
+    ],
+    "merges.txt": [
+      1671853,
+      null
+    ],
+    "model.safetensors": [
+      2263022417,
+      "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f"
+    ],
+    "model.safetensors.index.json": [
+      63964,
+      null
+    ],
+    "special_tokens_map.json": [
+      613,
+      null
+    ],
+    "tokenizer.json": [
+      11422654,
+      "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    ],
+    "tokenizer_config.json": [
+      5440,
+      null
+    ],
+    "vocab.json": [
+      2776833,
+      null
+    ]
+  },
+  "repo": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "rev": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b"
+}

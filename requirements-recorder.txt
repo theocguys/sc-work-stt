@@ -1,0 +1,1 @@
+d3200-ble-note-downloader @ git+https://github.com/andrewseago/d3200-ble-note-downloader.git@77356096b303bd8b68364ae21db2acd8194ac1ee

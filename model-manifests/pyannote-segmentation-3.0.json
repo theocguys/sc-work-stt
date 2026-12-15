@@ -1,0 +1,54 @@
+{
+  "files": {
+    ".gitattributes": [
+      1519,
+      null
+    ],
+    "README.md": [
+      4418,
+      null
+    ],
+    "config.json": [
+      408,
+      null
+    ],
+    "onnx/model.onnx": [
+      5986908,
+      "057ee564753071c0b09b5b611648b50ac188d50846bff5f01e9f7bbf1591ea25"
+    ],
+    "onnx/model_bnb4.onnx": [
+      5815342,
+      "1068e7f01b47e5410b232399f02890f61e95897313daac1bfe0d6a3307134fcc"
+    ],
+    "onnx/model_fp16.onnx": [
+      3000918,
+      "f3dba0c91270b923e9ce66e4cef123820cb73c9b07e47e03a3d7d4267e4fbec4"
+    ],
+    "onnx/model_int8.onnx": [
+      1542304,
+      "465d0975bf70fbf14fb77c0589a5d346a9c07c2170345f529cf774678446db76"
+    ],
+    "onnx/model_q4.onnx": [
+      5818448,
+      "b6b0462cd3555b183e8845d37f372d9be2c0dd9a04ce79991b361186cf4d23ac"
+    ],
+    "onnx/model_q4f16.onnx": [
+      2929425,
+      "e5664adf52a5637fb3785608772ca0d34c31911f96c4f48b3cebda0fb6f2c7ed"
+    ],
+    "onnx/model_quantized.onnx": [
+      1542308,
+      "93a3eb106923c9b76a7d8af07ac337dd24c2d0dcd20f1b6c55f21133e944d658"
+    ],
+    "onnx/model_uint8.onnx": [
+      1542308,
+      "93a3eb106923c9b76a7d8af07ac337dd24c2d0dcd20f1b6c55f21133e944d658"
+    ],
+    "preprocessor_config.json": [
+      158,
+      null
+    ]
+  },
+  "repo": "onnx-community/pyannote-segmentation-3.0",
+  "rev": "733a93b6473d019a773298e08cefa686894b1854"
+}

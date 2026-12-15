@@ -1,0 +1,70 @@
+{
+  "files": {
+    ".gitattributes": [
+      1570,
+      null
+    ],
+    "README.md": [
+      1077,
+      null
+    ],
+    "config.json": [
+      658,
+      null
+    ],
+    "onnx/model.onnx": [
+      470268533,
+      "4aa845c27760e06e9a686b9d8b5d440eae4b6612cd09e5b522b716d3941f77ff"
+    ],
+    "onnx/model_bnb4.onnx": [
+      397322585,
+      "fdb98424bf7e59d7fbd010ea41ba24d343875600ac849d6be22c7cc043101117"
+    ],
+    "onnx/model_fp16.onnx": [
+      235336732,
+      "0e0fe349c99ea21c6f3aa273af21f7fb753c1e1174ef1647032029c2be3251c3"
+    ],
+    "onnx/model_int8.onnx": [
+      118054593,
+      "4d24e2bc01a447951524466ef533e52944bf48509e6552810bcee1a2711cb02c"
+    ],
+    "onnx/model_q4.onnx": [
+      398649233,
+      "c5cee25d555ba3ff45b47d50cffd6d9d7842e3b1d21a91f417bc677845469969"
+    ],
+    "onnx/model_q4f16.onnx": [
+      204777691,
+      "cafab9d10773b6d976e102923b1d98385ac9c7959879d5cff032de3d8adb3b86"
+    ],
+    "onnx/model_quantized.onnx": [
+      118308185,
+      "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193"
+    ],
+    "onnx/model_uint8.onnx": [
+      118054630,
+      "ee13574a23e4384619a172d4c0c8c6b825528fde30258c56130d5e3efcc9c8f1"
+    ],
+    "quant_config.json": [
+      674,
+      null
+    ],
+    "sentencepiece.bpe.model": [
+      5069051,
+      "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+    ],
+    "special_tokens_map.json": [
+      167,
+      null
+    ],
+    "tokenizer.json": [
+      17082730,
+      "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+    ],
+    "tokenizer_config.json": [
+      443,
+      null
+    ]
+  },
+  "repo": "Xenova/multilingual-e5-small",
+  "rev": "761b726dd34fb83930e26aab4e9ac3899aa1fa78"
+}
